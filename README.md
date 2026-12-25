@@ -196,7 +196,6 @@ Verified workflows include:
 
 **Note:** An automated test suite has not yet been implemented.
 
-## CodeZero Usage and AI-Assisted Development
 
 ## CodeZero Usage and AI-Assisted Development
 
