@@ -198,4 +198,27 @@ Verified workflows include:
 
 ## CodeZero Usage and AI-Assisted Development
 
-Code
+## CodeZero Usage and AI-Assisted Development
+
+CodeZero, the Frigga Cloud Labs Code0 VS Code extension, was used during development to assist with repository analysis, code review, and documentation verification.
+
+### Activity 1 – Project Architecture and Security Analysis
+
+- **Task requested:** Analyze the DevDesk repository, including its folder structure, React frontend, Express backend, MongoDB models, JWT authentication, and security.
+- **How CodeZero helped:** Inspected the actual source files, explained the application architecture, traced authentication and authorization, and identified potential security improvements.
+- **Independent verification:** Reviewed the identified source files and verified the Git repository status.
+- **Final outcome:** Received a detailed architecture and security assessment without modifying project files.
+
+### Activity 2 – Code Quality and Functional Completeness Review
+
+- **Task requested:** Review backend APIs, authorization, frontend integration, validation, ticket workflows, error handling, and automated test coverage.
+- **How CodeZero helped:** Identified functional gaps, edge cases, missing automated tests, and potential improvements with file names and line numbers.
+- **Independent verification:** Compared findings with the source code and manually tested registration, login, ticket creation, ticket details, and administrator updates.
+- **Final outcome:** Received a prioritized code quality and functionality review without modifying project files.
+
+### Activity 3 – README Documentation Review
+
+- **Task requested:** Review the README for accuracy and completeness, including project structure, API endpoints, setup instructions, and documented features.
+- **How CodeZero helped:** Compared the documentation with repository files and identified potential documentation gaps and setup improvements.
+- **Independent verification:** Checked the actual local README, confirmed its contents and Git status, and identified a discrepancy between CodeZero's repository view and the actual file.
+- **Final outcome:** Completed a documentation review. No project files were modified.
